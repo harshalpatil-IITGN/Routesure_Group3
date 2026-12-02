@@ -1,0 +1,44 @@
+feature_name,source_table,type,availability,missing_treatment,description
+consignment_id,consignments.csv,Identifier,Pre-dispatch,None (Primary Key),Unique delivery commitment ID
+route_id,dispatch_runs.csv,Identifier,Pre-dispatch,None,Assigned dispatch run ID
+stop_id,dispatch_stops.csv,Identifier,Pre-dispatch,None,Planned stop ID on manifest
+depot_id,depots.csv,Categorical,Pre-dispatch,None,Originating depot code (DP01-DP08)
+recipient_zone_id,zones.csv,Categorical,Pre-dispatch,None,Target delivery zone code
+service_tier,consignments.csv,Categorical,Pre-dispatch,None,"Purchased SLA: Priority, Same-day, Standard"
+recipient_type,consignments.csv,Categorical,Pre-dispatch,None,"Delivery destination type: Home, Office, Shop"
+building_access_type,dispatch_stops.csv,Categorical,Pre-dispatch,Imputed as 'Unknown',"Access barrier: Easy, Apartment security, Restricted, etc."
+geo_quality_score,dispatch_stops.csv,Continuous,Pre-dispatch,Median imputation,Address geocode confidence score (0-100)
+planned_service_minutes,dispatch_stops.csv,Continuous,Pre-dispatch,Median imputation,Allocated service time at destination
+planned_stop_number,dispatch_stops.csv,Integer,Pre-dispatch,None,Ordinal position of stop on run manifest
+planned_stops,dispatch_runs.csv,Integer,Pre-dispatch,None,Total stops planned for the vehicle run
+stop_sequence_ratio,Computed (stops/runs),Continuous,At dispatch,None,planned_stop_number / planned_stops
+planned_distance_km,dispatch_runs.csv,Continuous,Pre-dispatch,Median imputation,Planned route road distance in km
+planned_duration_minutes,dispatch_runs.csv,Continuous,Pre-dispatch,Median imputation,Planned elapsed run duration in minutes
+departure_delay_minutes,Computed (runs),Continuous,At dispatch,None,actual_departure_at minus planned_departure_at
+loading_duration_minutes,Computed (runs),Continuous,At dispatch,None,actual_departure_at minus loading_started_at
+planned_slack_minutes,Computed (consignments/stops),Continuous,Pre-dispatch,None,promise_deadline_at minus planned_arrival_at
+effective_slack_minutes,Computed (consignments/runs),Continuous,At dispatch,None,planned_slack_minutes minus departure_delay_minutes
+is_effective_slack_negative,Computed,Binary,At dispatch,None,Indicator if effective slack is strictly negative
+forecast_traffic_index,forecast_updates.csv,Continuous,Pre-dispatch (as-of),Median imputation,Latest pre-departure forecast congestion (0-1)
+forecast_rain_mm,forecast_updates.csv,Continuous,Pre-dispatch (as-of),Median imputation,Latest pre-departure forecast precipitation (mm)
+forecast_wind_kph,forecast_updates.csv,Continuous,Pre-dispatch (as-of),Median imputation,Latest pre-departure forecast wind speed (kph)
+forecast_visibility_km,forecast_updates.csv,Continuous,Pre-dispatch (as-of),Median imputation,Latest pre-departure forecast visibility (km)
+parcel_count,parcels.csv,Integer,Pre-dispatch,None,Total physical parcels in consignment
+total_parcel_weight_kg,parcels.csv,Continuous,Pre-dispatch,Median imputation,Sum of parcel weights in consignment
+total_parcel_volume_litres,parcels.csv,Continuous,Pre-dispatch,Median imputation,Sum of parcel volumes in consignment
+has_fragile_parcel,parcels.csv,Binary,Pre-dispatch,None,"1 if any parcel is marked fragile, else 0"
+total_declared_value_inr,parcels.csv,Continuous,Pre-dispatch,Median imputation,Total declared value of consignment items in INR
+driver_tenure_days,Computed (drivers/runs),Continuous,At dispatch,Median imputation,Days since driver joined company
+training_band,drivers.csv,Categorical,Pre-dispatch,Imputed as 'Unknown',"Driver training level: Basic, Intermediate, Advanced"
+contract_type,drivers.csv,Categorical,Pre-dispatch,Imputed as 'Unknown',Driver contract: Partner vs Regular/Full-time
+vehicle_type,vehicles.csv,Categorical,Pre-dispatch,Imputed as 'Unknown',"Vehicle mode: Light truck, Mini-van, Two-wheeler"
+fuel_type,vehicles.csv,Categorical,Pre-dispatch,Imputed as 'Unknown',"Vehicle powertrain: Diesel, Electric, Petrol, CNG"
+rated_capacity_kg,vehicles.csv,Continuous,Pre-dispatch,Median imputation,Vehicle rated payload capacity in kg
+days_since_last_maintenance,maintenance_events.csv,Continuous,Pre-dispatch (as-of),Median imputation,Days since vehicle last completed maintenance
+typical_access_score,zones.csv,Continuous,Pre-dispatch,Median imputation,Zone long-term accessibility score
+avg_road_distance_km,zones.csv,Continuous,Pre-dispatch,Median imputation,Average distance from depot to delivery zone
+dock_capacity,depots.csv,Integer,Pre-dispatch,Median imputation,Originating depot dock handling units
+has_verified_contact,Computed (consignments),Binary,Pre-dispatch,None,1 if recipient contact verified before dispatch
+dispatch_hour,Computed (runs),Integer,At dispatch,None,Hour of actual vehicle departure (0-23)
+dispatch_dayofweek,Computed (runs),Integer,At dispatch,None,"Day of week of departure (0=Monday, 6=Sunday)"
+is_missed_promise,delivery_outcomes.csv,Target (Binary),POST-DISPATCH ONLY (Target),None,"1 if missed promise deadline or undelivered, 0 if on-time"

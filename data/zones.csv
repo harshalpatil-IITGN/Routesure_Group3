@@ -1,0 +1,41 @@
+zone_id,depot_id,zone_name,zone_type,typical_access_score,avg_road_distance_km
+ZN0101,DP01,Delhi Zone 1,Mixed Residential,64.4,13.1
+ZN0102,DP01,Delhi Zone 2,Dense Urban,58.5,12.7
+ZN0103,DP01,Delhi Zone 3,Mixed Residential,83.4,19.9
+ZN0104,DP01,Delhi Zone 4,Industrial,68.3,15.6
+ZN0105,DP01,Delhi Zone 5,Suburban,82.0,17.2
+ZN0201,DP02,Gurugram Zone 1,Suburban,66.0,17.8
+ZN0202,DP02,Gurugram Zone 2,Dense Urban,61.5,4.3
+ZN0203,DP02,Gurugram Zone 3,Suburban,96.7,8.1
+ZN0204,DP02,Gurugram Zone 4,Dense Urban,57.7,11.2
+ZN0205,DP02,Gurugram Zone 5,Suburban,64.9,14.2
+ZN0301,DP03,Noida Zone 1,Suburban,95.8,10.7
+ZN0302,DP03,Noida Zone 2,Suburban,76.9,8.7
+ZN0303,DP03,Noida Zone 3,Dense Urban,44.6,7.2
+ZN0304,DP03,Noida Zone 4,Industrial,73.9,18.7
+ZN0305,DP03,Noida Zone 5,Dense Urban,53.1,22.3
+ZN0401,DP04,Ahmedabad Zone 1,Dense Urban,82.5,16.2
+ZN0402,DP04,Ahmedabad Zone 2,Mixed Residential,75.9,14.6
+ZN0403,DP04,Ahmedabad Zone 3,Dense Urban,50.1,19.4
+ZN0404,DP04,Ahmedabad Zone 4,Mixed Residential,75.2,10.3
+ZN0405,DP04,Ahmedabad Zone 5,Mixed Residential,67.1,14.3
+ZN0501,DP05,Jaipur Zone 1,Industrial,80.3,10.9
+ZN0502,DP05,Jaipur Zone 2,Industrial,82.7,21.3
+ZN0503,DP05,Jaipur Zone 3,Dense Urban,68.4,6.9
+ZN0504,DP05,Jaipur Zone 4,Industrial,65.9,11.7
+ZN0505,DP05,Jaipur Zone 5,Dense Urban,67.1,14.8
+ZN0601,DP06,Pune Zone 1,Dense Urban,72.6,3.4
+ZN0602,DP06,Pune Zone 2,Dense Urban,53.0,22.4
+ZN0603,DP06,Pune Zone 3,Mixed Residential,90.7,16.7
+ZN0604,DP06,Pune Zone 4,Mixed Residential,61.2,16.8
+ZN0605,DP06,Pune Zone 5,Dense Urban,67.3,23.2
+ZN0701,DP07,Hyderabad Zone 1,Suburban,80.1,5.0
+ZN0702,DP07,Hyderabad Zone 2,Mixed Residential,69.8,6.8
+ZN0703,DP07,Hyderabad Zone 3,Dense Urban,65.1,10.8
+ZN0704,DP07,Hyderabad Zone 4,Mixed Residential,59.3,13.7
+ZN0705,DP07,Hyderabad Zone 5,Suburban,79.3,10.7
+ZN0801,DP08,Bengaluru Zone 1,Dense Urban,51.7,23.8
+ZN0802,DP08,Bengaluru Zone 2,Suburban,76.2,7.3
+ZN0803,DP08,Bengaluru Zone 3,Dense Urban,58.0,8.2
+ZN0804,DP08,Bengaluru Zone 4,Mixed Residential,96.6,10.0
+ZN0805,DP08,Bengaluru Zone 5,Industrial,78.5,5.7

@@ -1,0 +1,9 @@
+depot_id,city,region_code,dock_capacity,opened_on
+DP01,Delhi,DL,110,2022-04-01
+DP02,Gurugram,GGN,85,2023-06-01
+DP03,Noida,NOI,90,2021-11-01
+DP04,Ahmedabad,AMD,95,2022-09-01
+DP05,Jaipur,JPR,75,2023-02-01
+DP06,Pune,PUN,105,2021-06-01
+DP07,Hyderabad,HYD,112,2022-01-01
+DP08,Bengaluru,BLR,125,2021-07-01

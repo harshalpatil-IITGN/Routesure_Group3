@@ -1,0 +1,233 @@
+{
+  "train_rows": 34446,
+  "test_rows": 12182,
+  "split_date": "2026-02-01 00:00:00",
+  "overall_miss_rate": 0.2611,
+  "train_miss_rate": 0.2641,
+  "test_miss_rate": 0.2525,
+  "logistic_regression": {
+    "roc_auc": 0.748,
+    "pr_auc": 0.5202,
+    "brier_score": 0.1588,
+    "confusion_matrix": [
+      [
+        8697,
+        409
+      ],
+      [
+        2340,
+        736
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7879858657243817,
+        "recall": 0.9550845596310125,
+        "f1-score": 0.8635257905972298,
+        "support": 9106.0
+      },
+      "1": {
+        "precision": 0.6427947598253275,
+        "recall": 0.23927178153446033,
+        "f1-score": 0.3487325278370054,
+        "support": 3076.0
+      },
+      "accuracy": 0.7743391889673289,
+      "macro avg": {
+        "precision": 0.7153903127748547,
+        "recall": 0.5971781705827364,
+        "f1-score": 0.6061291592171176,
+        "support": 12182.0
+      },
+      "weighted avg": {
+        "precision": 0.7513245751525962,
+        "recall": 0.7743391889673289,
+        "f1-score": 0.7335385901169761,
+        "support": 12182.0
+      }
+    }
+  },
+  "hist_gradient_boosting": {
+    "roc_auc": 0.7425,
+    "pr_auc": 0.518,
+    "brier_score": 0.1597,
+    "confusion_matrix": [
+      [
+        8665,
+        441
+      ],
+      [
+        2325,
+        751
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7884440400363967,
+        "recall": 0.9515703931473753,
+        "f1-score": 0.8623606687898089,
+        "support": 9106.0
+      },
+      "1": {
+        "precision": 0.6300335570469798,
+        "recall": 0.244148244473342,
+        "f1-score": 0.351921274601687,
+        "support": 3076.0
+      },
+      "accuracy": 0.7729436874076506,
+      "macro avg": {
+        "precision": 0.7092387985416883,
+        "recall": 0.5978593188103587,
+        "f1-score": 0.6071409716957479,
+        "support": 12182.0
+      },
+      "weighted avg": {
+        "precision": 0.7484448079172499,
+        "recall": 0.7729436874076506,
+        "f1-score": 0.7334728362070916,
+        "support": 12182.0
+      }
+    }
+  },
+  "top_15_operational_simulation": {
+    "Random Baseline": {
+      "total_interventions": 2040,
+      "intercepted_misses": 507.8,
+      "precision_top_k": 0.2489,
+      "total_cost_inr": 244800.0,
+      "gross_savings_inr": 177728.29,
+      "net_benefit_inr": -67071.71,
+      "roi_percent": -27.4
+    },
+    "Priority Tier Heuristic": {
+      "total_interventions": 2040,
+      "intercepted_misses": 808.0,
+      "precision_top_k": 0.3961,
+      "total_cost_inr": 244800.0,
+      "gross_savings_inr": 282800.0,
+      "net_benefit_inr": 38000.0,
+      "roi_percent": 15.5
+    },
+    "Lowest Slack Heuristic": {
+      "total_interventions": 2040,
+      "intercepted_misses": 997.0,
+      "precision_top_k": 0.4887,
+      "total_cost_inr": 244800.0,
+      "gross_savings_inr": 348950.0,
+      "net_benefit_inr": 104150.0,
+      "roi_percent": 42.5
+    },
+    "Logistic Regression": {
+      "total_interventions": 2040,
+      "intercepted_misses": 1065.0,
+      "precision_top_k": 0.5221,
+      "total_cost_inr": 244800.0,
+      "gross_savings_inr": 372750.0,
+      "net_benefit_inr": 127950.0,
+      "roi_percent": 52.3
+    },
+    "Gradient Boosting": {
+      "total_interventions": 2040,
+      "intercepted_misses": 1050.0,
+      "precision_top_k": 0.5147,
+      "total_cost_inr": 244800.0,
+      "gross_savings_inr": 367500.0,
+      "net_benefit_inr": 122700.0,
+      "roi_percent": 50.1
+    }
+  },
+  "depot_breakdown": {
+    "DP01": {
+      "count": 1584,
+      "miss_rate": 0.25,
+      "roc_auc": 0.7437,
+      "pr_auc": 0.5107
+    },
+    "DP02": {
+      "count": 1533,
+      "miss_rate": 0.2655,
+      "roc_auc": 0.7356,
+      "pr_auc": 0.5139
+    },
+    "DP03": {
+      "count": 1450,
+      "miss_rate": 0.2662,
+      "roc_auc": 0.7205,
+      "pr_auc": 0.4797
+    },
+    "DP04": {
+      "count": 1464,
+      "miss_rate": 0.263,
+      "roc_auc": 0.7668,
+      "pr_auc": 0.5658
+    },
+    "DP05": {
+      "count": 1654,
+      "miss_rate": 0.2376,
+      "roc_auc": 0.7527,
+      "pr_auc": 0.5139
+    },
+    "DP06": {
+      "count": 1403,
+      "miss_rate": 0.2445,
+      "roc_auc": 0.7628,
+      "pr_auc": 0.5736
+    },
+    "DP07": {
+      "count": 1543,
+      "miss_rate": 0.2631,
+      "roc_auc": 0.7648,
+      "pr_auc": 0.5391
+    },
+    "DP08": {
+      "count": 1551,
+      "miss_rate": 0.2321,
+      "roc_auc": 0.7342,
+      "pr_auc": 0.4988
+    }
+  },
+  "tier_breakdown": {
+    "Priority": {
+      "count": 2826,
+      "miss_rate": 0.3892,
+      "roc_auc": 0.7168,
+      "pr_auc": 0.6246
+    },
+    "Same-day": {
+      "count": 3358,
+      "miss_rate": 0.2767,
+      "roc_auc": 0.7274,
+      "pr_auc": 0.5179
+    },
+    "Standard": {
+      "count": 5998,
+      "miss_rate": 0.1746,
+      "roc_auc": 0.717,
+      "pr_auc": 0.3739
+    }
+  },
+  "top_risk_features": {
+    "building_access_type_Restricted access": 0.3734,
+    "forecast_traffic_index": 0.2883,
+    "stop_sequence_ratio": 0.1893,
+    "forecast_rain_mm": 0.1795,
+    "departure_delay_minutes": 0.1559,
+    "planned_stops": 0.1129,
+    "training_band_Basic": 0.0861,
+    "has_fragile_parcel": 0.0437,
+    "total_parcel_volume_litres": 0.0414,
+    "planned_distance_km": 0.0347
+  },
+  "top_protective_features": {
+    "effective_slack_minutes": -0.4107,
+    "planned_slack_minutes": -0.3966,
+    "training_band_Advanced": -0.3184,
+    "building_access_type_Unknown": -0.2555,
+    "building_access_type_Easy": -0.2311,
+    "building_access_type_Commercial reception": -0.2012,
+    "contract_type_Full-time": -0.1613,
+    "depot_id_DP06": -0.158,
+    "recipient_type_Shop": -0.1516,
+    "contract_type_Partner": -0.1359
+  }
+}
