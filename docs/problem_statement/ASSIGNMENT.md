@@ -90,16 +90,16 @@ Submit one readable `.ipynb`, a final modelling table (CSV), a feature dictionar
 
 ### Suggested marking rubric (20 marks)
 
-| Component | Marks |
-|---|---:|
-| Business problem, alternatives and meaningful KPIs | 2 |
-| Source investigation, relationships, data quality | 3 |
-| Prediction unit, target definition and time availability | 4 |
-| Two journey traces and current business heuristics | 2 |
-| Hypotheses, cohorts and statistical interpretation | 3 |
-| At least 15 leakage-safe features, documentation | 3 |
-| Chronological validation, model results and recommendations | 3 |
-| **Total** | **20** |
+| Component                                                   |        Marks |
+| ----------------------------------------------------------- | -----------: |
+| Business problem, alternatives and meaningful KPIs          |            2 |
+| Source investigation, relationships, data quality           |            3 |
+| Prediction unit, target definition and time availability    |            4 |
+| Two journey traces and current business heuristics          |            2 |
+| Hypotheses, cohorts and statistical interpretation          |            3 |
+| At least 15 leakage-safe features, documentation            |            3 |
+| Chronological validation, model results and recommendations |            3 |
+| **Total**                                             | **20** |
 
 ## 7. What this case deliberately does not provide
 
